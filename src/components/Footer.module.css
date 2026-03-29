@@ -1,62 +1,99 @@
-.footer {
-  background-color: var(--navy);
+.footerWrapper {
+  width: 100%;
+}
+
+.mainFooter {
+  background-color: #1a237e; /* Using a vibrant navy blue similar to the image */
+  padding: 60px 0 40px;
   color: var(--white);
-  padding: 80px 0 40px;
-  text-align: center;
+  font-family: var(--font-inter), sans-serif;
 }
 
-.title {
-  color: var(--gold);
-  font-size: 2.5rem;
-  margin-bottom: 10px;
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.subtitle {
-  font-size: 1rem;
-  font-weight: 300;
-  margin-bottom: 40px;
-  color: #e0e0e0;
-}
-
-.contactCard {
-  background-color: #23273F;
-  border-radius: 8px;
-  padding: 40px;
-  max-width: 600px;
-  margin: 0 auto 40px;
+.footerCol {
   display: flex;
   flex-direction: column;
-  gap: 30px;
-  text-align: center;
+}
+
+.colTitle {
+  color: var(--gold);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerLink {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footerLink:hover {
+  color: var(--gold);
+}
+
+.contactText {
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  line-height: 1.5;
 }
 
 .contactItem {
   display: flex;
-  flex-direction: column;
   align-items: center;
   gap: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
 }
 
-.contactLabel {
-  color: var(--gold);
-  font-size: 1.2rem;
-  font-weight: 600;
+.socialIcons {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  gap: 15px;
+  margin-top: 5px;
 }
 
-.contactText {
-  font-size: 1rem;
-  color: var(--white);
+.icon {
+  width: 20px;
+  height: 20px;
+  fill: var(--white);
+  transition: fill 0.3s ease;
 }
 
-.availability {
-  font-size: 0.875rem;
-  color: #e0e0e0;
-  margin-bottom: 30px;
+.icon:hover {
+  fill: var(--gold);
 }
 
-.buttonContainer {
-  margin-top: 20px;
+.bottomBar {
+  background-color: #0d1245;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #8c9eff;
+  margin-top: 40px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .footerGrid {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
 }

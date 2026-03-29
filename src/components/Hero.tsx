@@ -5,13 +5,25 @@ const Hero = () => {
   return (
     <section className={styles.heroSection}>
       <div className="container">
-        <h1 className={styles.title}>Find Your Dream Home<br/>in Accra</h1>
-        <p className={styles.subtitle}>
-          Discover premium properties across Ghana&apos;s finest neighborhoods
-        </p>
-        <div className={styles.buttonGroup}>
-          <button className="btn-gold">BROWSE PROPERTIES</button>
-          <button className="btn-outline-gold">CALL US NOW</button>
+        <div className={styles.heroContent}>
+          
+          <div className={styles.awardsBanner}>
+            <span className={styles.awardsTitle}>AFRICAN PROPERTY AWARDS</span>
+            <span className={styles.awardsYear}>2022-<br/>2023</span>
+          </div>
+
+          <p className={styles.subtitleTop}>
+            GHANA&apos;S REAL ESTATE EXPERTS
+          </p>
+          <h1 className={styles.title}>
+            WELCOME TO <br/>
+            FAIRHAVEN <br/>
+            PROPERTIES
+          </h1>
+          <p className={styles.subtitleBottom}>
+            Discover premium homes, investment opportunities and curated neighborhoods across Accra through a refined modern property experience.
+          </p>
+
         </div>
       </div>
     </section>

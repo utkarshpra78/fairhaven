@@ -1,13 +1,18 @@
 .header {
-  background-color: var(--navy);
-  padding: 15px 0;
-  color: var(--white);
+  background-color: var(--white);
+  padding: 20px 0;
+  color: var(--navy);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* subtle shadow */
+  position: relative;
+  z-index: 50;
 }
 
 .headerContainer {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .logoArea {
@@ -17,28 +22,48 @@
 }
 
 .logoImage {
-  height: 40px;
+  height: 60px;
   width: auto;
   object-fit: contain;
 }
 
-.logoText {
-  font-family: var(--font-playfair), serif;
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--gold);
+.logoTextContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.logoTitle {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.logoSubtitle {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: #777;
   letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .nav {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 20px 30px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 1;
 }
 
 .navLink {
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy);
   text-transform: uppercase;
   letter-spacing: 1px;
   transition: color 0.3s ease;
@@ -48,8 +73,19 @@
   color: var(--gold);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 992px) {
   .nav {
-    display: none; /* Hide on mobile for simplicity, could add hamburger */
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .logoTitle {
+    font-size: 1.1rem;
+  }
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
   }
 }
