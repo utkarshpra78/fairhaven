@@ -1,0 +1,42 @@
+.heroSection {
+  background-color: var(--navy);
+  /* A simple repeating chevron/zigzag or linear gradient to simulate the pattern */
+  background: linear-gradient(135deg, rgba(27,30,50,1) 0%, rgba(35,39,63,1) 50%, rgba(27,30,50,1) 100%);
+  padding: 120px 0 160px; /* Extra bottom padding for the floating search bar */
+  text-align: center;
+  color: var(--white);
+  position: relative;
+}
+
+.title {
+  color: var(--gold);
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 50px;
+  color: #e0e0e0;
+  font-weight: 300;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+  .buttonGroup {
+    flex-direction: column;
+    padding: 0 40px;
+  }
+}

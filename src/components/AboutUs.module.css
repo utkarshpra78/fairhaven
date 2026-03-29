@@ -1,0 +1,32 @@
+.section {
+  background-color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--navy);
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  font-weight: 300;
+  font-family: var(--font-inter), sans-serif;
+  margin-bottom: 40px;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+.highlight {
+  font-weight: 700;
+  color: var(--navy);
+}
